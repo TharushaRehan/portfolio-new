@@ -11,9 +11,9 @@ export const DATA = {
   initials: "TP",
   url: "https://tharusha-perera-portfolio.vercel.app",
   description:
-    "Software Engineer building web and mobile apps people love. Full-stack with Next.js, React Native and TypeScript.",
+    "Product Engineer who takes web and mobile apps from idea to launch, and looks after them once live. Full-stack with Next.js, React Native and TypeScript.",
   summary:
-    "I'm a dedicated, detail-oriented Software Engineer with experience in [mobile and web application development](/#projects). I specialize in building user-friendly interfaces, scalable backend services and seamless integrations. I'm currently a full-stack engineer at Upview Technologies, after leading development as an intern at Cloud99X, and I hold a [BEng (Hons) in Software Engineering](/#education) from the University of Westminster. With strong problem-solving skills and leadership experience, I focus on shipping high-quality products that meet user needs and business goals.",
+    "I like owning a product all the way through: working out what to build, designing the data and APIs behind it, and shipping it on [web and mobile](/#projects). At Upview Technologies I work full-stack, from the screens people use to the backend and payments behind them. Before that, I was the lead developer on my team at Cloud99X while still an intern. I hold a [BEng (Hons) in Software Engineering](/#education) from the University of Westminster, and I build with AI tools every day. Here's [how I work](/how-i-work).",
   avatarUrl: "/avatars/profile-pic-4.jpg",
   skills: [
     { name: "React Native", icon: ReactLight },
@@ -67,7 +67,7 @@ export const DATA = {
       positions: [
         {
           title: "Software Engineer - Full Stack",
-          start: "September 2025",
+          start: "November 2025",
           end: "Present",
           description:
             "Full-stack mobile and web development across frontend, backend and API integration with React Native, Next.js, TypeScript, Supabase, Razorpay, Stripe and GCP. Collaborate with cross-functional teams to deliver high-quality features and seamless integrations, taking ownership of projects end to end.",
@@ -114,6 +114,97 @@ export const DATA = {
       end: "July 2021",
     },
   ],
+  howIWork: {
+    intro:
+      "AI tools are part of how I build every day. They take on the typing, so more of my time goes into deciding what to build and checking that it's right.",
+    // the SDLC, in order
+    steps: [
+      {
+        phase: "Plan",
+        figure: "cuts",
+        title: "Scope it small",
+        description:
+          "Work starts as an issue with clear acceptance criteria, cut small enough to build and review in one go.",
+        points: [
+          "The acceptance criteria are written before any code.",
+          "If one can't be met, I say so instead of quietly skipping it.",
+        ],
+        ai: "Claude helps me draft and split the issues. I decide what goes in them.",
+      },
+      {
+        phase: "Design",
+        figure: "layers",
+        title: "Agree on the shape first",
+        description:
+          "I settle the data model, the API contract and who can access what before building screens on top of them.",
+        points: [
+          "Web, mobile and backend share one set of types and validation schemas.",
+          "Colours, type and components come from one design system, in light and dark.",
+        ],
+        ai: "Decisions and the reasons behind them live in the repo, where Claude Code reads them before it writes anything.",
+      },
+      {
+        phase: "Build",
+        figure: "printer",
+        title: "Build with AI",
+        description:
+          "I build with Claude Code. Each repo carries its own guide to the architecture, conventions and commands, so the code it writes fits the codebase.",
+        points: [
+          "Lint rules hold the boundaries between apps, whoever wrote the code.",
+          "Secrets stay out of the repo, and every new variable is documented.",
+        ],
+        ai: "Claude Code works on one issue at a time, and checks the docs for the installed version instead of relying on memory.",
+      },
+      {
+        phase: "Test",
+        figure: "rig",
+        title: "Prove it works",
+        description:
+          "New endpoints get end-to-end tests for the normal path, bad input and access that should be refused.",
+        points: [
+          "Browser and accessibility tests run against the built site.",
+          "Tests check that one customer can never reach another's data.",
+        ],
+        ai: "Claude Code writes tests along with the feature, and runs the full set before it calls anything finished.",
+      },
+      {
+        phase: "Review",
+        figure: "loupe",
+        title: "Check everything",
+        description:
+          "Nothing counts as done until types, lint and tests pass. I review the changes myself, and nothing is committed until I say so.",
+        points: [
+          "CI runs the same checks again on every pull request.",
+          "Screens are checked in both light and dark mode.",
+        ],
+        ai: "Claude Code leaves its changes uncommitted with a summary. What goes in is my call.",
+      },
+      {
+        phase: "Release",
+        figure: "barge",
+        title: "Ship it",
+        description:
+          "Each feature goes out on its own branch, linked to the issue it solves, so every change is easy to trace.",
+        points: [
+          "Features come together on a development branch before they go to main.",
+          "Mobile apps have separate development, preview and production builds.",
+        ],
+        ai: "Claude Code doesn't commit, push or merge unless I ask it to.",
+      },
+      {
+        phase: "Maintain",
+        figure: "loop",
+        title: "Keep it healthy",
+        description:
+          "Shipping isn't the end. Bugs and follow-ups become issues too, and go through the same steps as a new feature.",
+        points: [
+          "Database changes go through migrations, each logged with a date.",
+          "The repo's guides are kept up to date as the code changes.",
+        ],
+        ai: "When something catches us out, it goes into the repo's guide, so Claude Code doesn't trip on it twice.",
+      },
+    ],
+  },
   projects: [
     {
       title: "Nym",
