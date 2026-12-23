@@ -45,6 +45,12 @@ export const DATA = {
         icon: Icons.github,
         navbar: true,
       },
+      npm: {
+        name: "npm",
+        url: "https://www.npmjs.com/~tharusha_perera",
+        icon: Icons.npm,
+        navbar: true,
+      },
       LinkedIn: {
         name: "LinkedIn",
         url: "https://www.linkedin.com/in/tharusha-perera/",
