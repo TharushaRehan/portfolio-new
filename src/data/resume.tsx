@@ -11,9 +11,9 @@ export const DATA = {
   initials: "TP",
   url: "https://tharusha-perera-portfolio.vercel.app",
   description:
-    "Software Engineer building web and mobile apps people love. Full-stack with Next.js, React Native and TypeScript.",
+    "Product Engineer who takes web and mobile apps from idea to launch, and looks after them once live. Full-stack with Next.js, React Native and TypeScript.",
   summary:
-    "I'm a dedicated, detail-oriented Software Engineer with experience in [mobile and web application development](/#projects). I specialize in building user-friendly interfaces, scalable backend services and seamless integrations. I'm currently a full-stack engineer at Upview Technologies, after leading development as an intern at Cloud99X, and I hold a [BEng (Hons) in Software Engineering](/#education) from the University of Westminster. With strong problem-solving skills and leadership experience, I focus on shipping high-quality products that meet user needs and business goals.",
+    "I like owning a product all the way through: working out what to build, designing the data and APIs behind it, and shipping it on [web and mobile](/#projects). At Upview Technologies I work full-stack, from the screens people use to the backend and payments behind them. Before that, I was the lead developer on my team at Cloud99X while still an intern. I hold a [BEng (Hons) in Software Engineering](/#education) from the University of Westminster, and I build with AI tools every day. Here's [how I work](/how-i-work).",
   avatarUrl: "/avatars/profile-pic-4.jpg",
   skills: [
     { name: "React Native", icon: ReactLight },
