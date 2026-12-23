@@ -49,7 +49,8 @@ export default function HowIWorkSection() {
           <Button
             asChild
             size="sm"
-            className="group shrink-0 gap-1.5 rounded-lg bg-background hover:bg-background bg-linear-to-b from-primary/70 to-primary hover:from-primary/85"
+            variant="gradient"
+            className="group shrink-0 gap-1.5 rounded-lg"
           >
             <Link href="/how-i-work">
               See how I work
