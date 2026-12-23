@@ -8,6 +8,7 @@ import ContactSection from "@/components/section/contact-section";
 import FreelanceSection, {
   AvailableDot,
 } from "@/components/section/freelance-section";
+import HowIWorkSection from "@/components/section/how-i-work-section";
 import ProjectsSection from "@/components/section/projects-section";
 import WorkSection from "@/components/section/work-section";
 import { ArrowUpRight } from "lucide-react";
@@ -169,6 +170,11 @@ export default function Page() {
             ))}
           </div>
         </div>
+      </section>
+      <section id="how-i-work">
+        <BlurFade delay={BLUR_FADE_DELAY * 11}>
+          <HowIWorkSection />
+        </BlurFade>
       </section>
       <section id="projects">
         <BlurFade delay={BLUR_FADE_DELAY * 11}>

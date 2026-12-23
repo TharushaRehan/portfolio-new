@@ -67,7 +67,7 @@ export const DATA = {
       positions: [
         {
           title: "Software Engineer - Full Stack",
-          start: "September 2025",
+          start: "November 2025",
           end: "Present",
           description:
             "Full-stack mobile and web development across frontend, backend and API integration with React Native, Next.js, TypeScript, Supabase, Razorpay, Stripe and GCP. Collaborate with cross-functional teams to deliver high-quality features and seamless integrations, taking ownership of projects end to end.",
@@ -114,6 +114,97 @@ export const DATA = {
       end: "July 2021",
     },
   ],
+  howIWork: {
+    intro:
+      "AI tools are part of how I build every day. They take on the typing, so more of my time goes into deciding what to build and checking that it's right.",
+    // the SDLC, in order
+    steps: [
+      {
+        phase: "Plan",
+        figure: "cuts",
+        title: "Scope it small",
+        description:
+          "Work starts as an issue with clear acceptance criteria, cut small enough to build and review in one go.",
+        points: [
+          "The acceptance criteria are written before any code.",
+          "If one can't be met, I say so instead of quietly skipping it.",
+        ],
+        ai: "Claude helps me draft and split the issues. I decide what goes in them.",
+      },
+      {
+        phase: "Design",
+        figure: "layers",
+        title: "Agree on the shape first",
+        description:
+          "I settle the data model, the API contract and who can access what before building screens on top of them.",
+        points: [
+          "Web, mobile and backend share one set of types and validation schemas.",
+          "Colours, type and components come from one design system, in light and dark.",
+        ],
+        ai: "Decisions and the reasons behind them live in the repo, where Claude Code reads them before it writes anything.",
+      },
+      {
+        phase: "Build",
+        figure: "printer",
+        title: "Build with AI",
+        description:
+          "I build with Claude Code. Each repo carries its own guide to the architecture, conventions and commands, so the code it writes fits the codebase.",
+        points: [
+          "Lint rules hold the boundaries between apps, whoever wrote the code.",
+          "Secrets stay out of the repo, and every new variable is documented.",
+        ],
+        ai: "Claude Code works on one issue at a time, and checks the docs for the installed version instead of relying on memory.",
+      },
+      {
+        phase: "Test",
+        figure: "rig",
+        title: "Prove it works",
+        description:
+          "New endpoints get end-to-end tests for the normal path, bad input and access that should be refused.",
+        points: [
+          "Browser and accessibility tests run against the built site.",
+          "Tests check that one customer can never reach another's data.",
+        ],
+        ai: "Claude Code writes tests along with the feature, and runs the full set before it calls anything finished.",
+      },
+      {
+        phase: "Review",
+        figure: "loupe",
+        title: "Check everything",
+        description:
+          "Nothing counts as done until types, lint and tests pass. I review the changes myself, and nothing is committed until I say so.",
+        points: [
+          "CI runs the same checks again on every pull request.",
+          "Screens are checked in both light and dark mode.",
+        ],
+        ai: "Claude Code leaves its changes uncommitted with a summary. What goes in is my call.",
+      },
+      {
+        phase: "Release",
+        figure: "barge",
+        title: "Ship it",
+        description:
+          "Each feature goes out on its own branch, linked to the issue it solves, so every change is easy to trace.",
+        points: [
+          "Features come together on a development branch before they go to main.",
+          "Mobile apps have separate development, preview and production builds.",
+        ],
+        ai: "Claude Code doesn't commit, push or merge unless I ask it to.",
+      },
+      {
+        phase: "Maintain",
+        figure: "loop",
+        title: "Keep it healthy",
+        description:
+          "Shipping isn't the end. Bugs and follow-ups become issues too, and go through the same steps as a new feature.",
+        points: [
+          "Database changes go through migrations, each logged with a date.",
+          "The repo's guides are kept up to date as the code changes.",
+        ],
+        ai: "When something catches us out, it goes into the repo's guide, so Claude Code doesn't trip on it twice.",
+      },
+    ],
+  },
   projects: [
     {
       title: "Nym",
