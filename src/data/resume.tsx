@@ -120,6 +120,26 @@ export const DATA = {
       end: "July 2021",
     },
   ],
+  openSource: {
+    intro: "Tools I build and share on npm, free for anyone to use.",
+    // newest first; the home page names the first one
+    packages: [
+      {
+        name: "pdpa-audit-lk",
+        description:
+          "An agent skill that checks a software product against Sri Lanka's Personal Data Protection Act and reports the gaps.",
+        points: [
+          "Maps personal data from collection to deletion",
+          "Backs every finding with a section of the Act and its evidence",
+          "Writes the results up as a PDF report",
+          "Works with Claude Code and Codex",
+        ],
+        install: "npx pdpa-audit-lk init",
+        npm: "https://www.npmjs.com/package/pdpa-audit-lk",
+        source: "https://github.com/TharushaRehan/pdpa-audit-lk-",
+      },
+    ],
+  },
   howIWork: {
     intro:
       "AI tools are part of how I build every day. They take on the typing, so more of my time goes into deciding what to build and checking that it's right.",

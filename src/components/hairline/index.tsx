@@ -2,6 +2,7 @@
 import { useEffect, useRef } from "react";
 import { HL } from "./kernel";
 import { barge } from "./figures/barge";
+import { carton } from "./figures/carton";
 import { cuts } from "./figures/cuts";
 import { layers } from "./figures/layers";
 import { loop } from "./figures/loop";
@@ -9,7 +10,7 @@ import { loupe } from "./figures/loupe";
 import { printer } from "./figures/printer";
 import { rig } from "./figures/rig";
 
-const FIGURES = { cuts, layers, printer, rig, loupe, barge, loop };
+const FIGURES = { carton, cuts, layers, printer, rig, loupe, barge, loop };
 
 /**
  * Mounts a Hairline figure. It plays its own tour until a pointer arrives.
